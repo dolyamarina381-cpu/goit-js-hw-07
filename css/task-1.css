@@ -1,0 +1,30 @@
+#categories {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 20px;
+  list-style: none;
+}
+
+.item {
+  background: #f3f3f8;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.item h2 {
+  margin-bottom: 15px;
+}
+
+.item ul {
+  list-style: none;
+  padding: 0;
+}
+
+.item ul li {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  background: #fff;
+}
